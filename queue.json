@@ -758,7 +758,7 @@
       "type": "REELS",
       "at": "2026-12-16T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "20-script-name-birthstone-necklace",
       "etsy": "https://www.etsy.com/listing/4540865770",
       "media": [
@@ -766,7 +766,10 @@
       ],
       "caption": "Your name, your month, in script ✨\n\nYour chosen name in delicate script with one sparkling birthstone — an elegant everyday keepsake on a force or twist chain.\n\n✨ Delicate script name · One birthstone accent · Force or twist chain\n💛 925 Sterling Silver · 14K Gold Plated\n💸 From $80.73 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift — made just for her.\n📌 Save this for your gift list\n🛍️ Personalize yours on Etsy — link in bio\n\n💬 Whose name would you write in script? ✍️👇\n\n#ALNIVA #namenecklace #scriptnecklace #birthstonenecklace #christmasgift",
       "caption_v": "holiday",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-16T22:50:57.941Z",
+      "ig_id": "18124247242968543",
+      "permalink": "https://www.instagram.com/reel/DhBt0s6yVKS/"
     },
     {
       "id": "2026-12-07-story-20-script-name-birthstone-necklace",
@@ -774,14 +777,17 @@
       "type": "STORIES",
       "at": "2026-12-16T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "20-script-name-birthstone-necklace",
       "etsy": "https://www.etsy.com/listing/4540865770",
       "media": [
         "https://res.cloudinary.com/wfisznbz/video/upload/v1795765420/alniva/20-script-name-birthstone-necklace/hook.mp4"
       ],
       "caption": "",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-16T22:51:38.303Z",
+      "ig_id": "18137851324754084",
+      "permalink": "https://www.instagram.com/stories/alniva_jewelry/4053723022864492112"
     },
     {
       "id": "2026-12-08-reel-13-initial-birthstone-necklace",
