@@ -795,7 +795,7 @@
       "type": "REELS",
       "at": "2026-12-17T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "13-initial-birthstone-necklace",
       "etsy": "https://www.etsy.com/listing/4540840241",
       "media": [
@@ -803,7 +803,10 @@
       ],
       "caption": "A letter and a month to remember ✨\n\nOne custom letter pendant and one sparkling rectangular birthstone — a meaningful pairing for a name, a person or a special month.\n\n✨ Custom letter pendant · Rectangle birthstone · Birth-month meaning\n💛 925 Sterling Silver · 14K Gold Plated\n💸 From $79.37 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift — made just for her.\n📌 Save this for your gift list\n🛍️ Personalize yours on Etsy — link in bio\n\n💬 Which initial and birth month would you choose? 👇\n\n#ALNIVA #birthstonenecklace #initialnecklace #birthmonth #christmasgift",
       "caption_v": "holiday",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-17T20:12:09.290Z",
+      "ig_id": "17918917023477802",
+      "permalink": "https://www.instagram.com/reel/DhEAcGviikL/"
     },
     {
       "id": "2026-12-08-story-13-initial-birthstone-necklace",
@@ -811,14 +814,17 @@
       "type": "STORIES",
       "at": "2026-12-17T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "13-initial-birthstone-necklace",
       "etsy": "https://www.etsy.com/listing/4540840241",
       "media": [
         "https://res.cloudinary.com/wfisznbz/video/upload/v1795765391/alniva/13-initial-birthstone-necklace/hook.mp4"
       ],
       "caption": "",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-17T20:12:49.528Z",
+      "ig_id": "18113307704628135",
+      "permalink": "https://www.instagram.com/stories/alniva_jewelry/4054367848301533259"
     },
     {
       "id": "2026-12-08-carousel-26-initial-bead-necklace",
