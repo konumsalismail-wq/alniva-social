@@ -855,7 +855,7 @@
       "type": "REELS",
       "at": "2026-12-18T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "29-dainty-initial-necklace",
       "etsy": "https://www.etsy.com/listing/4476828904",
       "media": [
@@ -863,7 +863,10 @@
       ],
       "caption": "Small letter, big love ✨\n\nA delicate letter pendant with a tiny heart detail — timeless, personal and made for everyday elegance.\n\n✨ Letter with heart detail · Initials A to Z · Dainty everyday chain\n💛 925 Sterling Silver\n💸 From $67.28 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift — made just for her.\n📌 Save this for your gift list\n🛍️ Personalize yours on Etsy — link in bio\n\n💬 Which letter would you wear every day? 👇\n\n#ALNIVA #initialnecklace #daintynecklace #heartnecklace #christmasgift",
       "caption_v": "holiday",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-18T20:15:18.279Z",
+      "ig_id": "18161034034538169",
+      "permalink": "https://www.instagram.com/reel/DhGlmS-hACY/"
     },
     {
       "id": "2026-12-09-story-29-dainty-initial-necklace",
@@ -871,14 +874,17 @@
       "type": "STORIES",
       "at": "2026-12-18T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "29-dainty-initial-necklace",
       "etsy": "https://www.etsy.com/listing/4476828904",
       "media": [
         "https://res.cloudinary.com/wfisznbz/video/upload/v1795765438/alniva/29-dainty-initial-necklace/hook.mp4"
       ],
       "caption": "",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-18T20:15:58.828Z",
+      "ig_id": "18019407236756611",
+      "permalink": "https://www.instagram.com/stories/alniva_jewelry/4055094213057220358"
     },
     {
       "id": "2026-12-10-reel-16-initial-disc-necklace",
