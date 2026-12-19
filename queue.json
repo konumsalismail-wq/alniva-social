@@ -892,7 +892,7 @@
       "type": "REELS",
       "at": "2026-12-19T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "16-initial-disc-necklace",
       "etsy": "https://www.etsy.com/listing/4540738454",
       "media": [
@@ -900,7 +900,10 @@
       ],
       "caption": "Minimal. Meaningful. ✨\n\nA clean round disc featuring the initial of your choice — minimalist enough for every day, meaningful enough for forever.\n\n✨ Round disc pendant · Initials A to Z · Everyday minimalist\n💛 925 Sterling Silver · 14K Gold Plated\n💸 From $81.98 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift — made just for her.\n📌 Save this for your gift list\n🛍️ Personalize yours on Etsy — link in bio\n\n💬 Whose initial belongs on your disc? 👇\n\n#ALNIVA #discnecklace #initialnecklace #minimalistnecklace #christmasgift",
       "caption_v": "holiday",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-19T19:26:57.454Z",
+      "ig_id": "18176529781479767",
+      "permalink": "https://www.instagram.com/reel/DhJE24oM4yR/"
     },
     {
       "id": "2026-12-10-story-16-initial-disc-necklace",
@@ -908,14 +911,17 @@
       "type": "STORIES",
       "at": "2026-12-19T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "16-initial-disc-necklace",
       "etsy": "https://www.etsy.com/listing/4540738454",
       "media": [
         "https://res.cloudinary.com/wfisznbz/video/upload/v1795765403/alniva/16-initial-disc-necklace/hook.mp4"
       ],
       "caption": "",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-19T19:27:37.836Z",
+      "ig_id": "17973494694219384",
+      "permalink": "https://www.instagram.com/stories/alniva_jewelry/4055794660184690195"
     },
     {
       "id": "2026-12-11-reel-31-scattered-initial-birthstone-necklace",
