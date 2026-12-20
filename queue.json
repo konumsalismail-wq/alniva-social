@@ -929,7 +929,7 @@
       "type": "REELS",
       "at": "2026-12-20T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "31-scattered-initial-birthstone-necklace",
       "etsy": "https://www.etsy.com/listing/4476827843",
       "media": [
@@ -937,7 +937,10 @@
       ],
       "caption": "Initials & stones, scattered with love ✨\n\nInitials and colorful birthstones scattered along a delicate chain — a personal way to wear your whole family every day.\n\n✨ Scattered initials · Colorful birthstones · Mix for the whole family\n💛 925 Sterling Silver\n💸 From $71.76 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift — made just for her.\n📌 Save this for your gift list\n🛍️ Personalize yours on Etsy — link in bio\n\n💬 How many initials and stones would your family have? 👇\n\n#ALNIVA #birthstonenecklace #initialnecklace #familynecklace #christmasgift",
       "caption_v": "holiday",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-20T19:43:37.810Z",
+      "ig_id": "17983800432138855",
+      "permalink": "https://www.instagram.com/reel/DhLrkL9PD9T/"
     },
     {
       "id": "2026-12-11-story-31-scattered-initial-birthstone-necklace",
@@ -945,14 +948,17 @@
       "type": "STORIES",
       "at": "2026-12-20T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "31-scattered-initial-birthstone-necklace",
       "etsy": "https://www.etsy.com/listing/4476827843",
       "media": [
         "https://res.cloudinary.com/wfisznbz/video/upload/v1795765449/alniva/31-scattered-initial-birthstone-necklace/hook.mp4"
       ],
       "caption": "",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-20T19:44:59.652Z",
+      "ig_id": "18347925694277118",
+      "permalink": "https://www.instagram.com/stories/alniva_jewelry/4056528240452584579"
     },
     {
       "id": "2026-12-11-carousel-07-initial-zodiac-necklace",
