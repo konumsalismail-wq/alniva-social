@@ -989,7 +989,7 @@
       "type": "REELS",
       "at": "2026-12-21T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "27-initial-tag-necklace",
       "etsy": "https://www.etsy.com/listing/4539389565",
       "media": [
@@ -997,7 +997,10 @@
       ],
       "caption": "Timeless, with your initial ✨\n\nA rectangular tag pendant featuring your chosen initial — timeless, minimal and easy to wear with everything.\n\n✨ Rectangular tag pendant · Initials A to Z · Clean minimalist look\n💛 925 Sterling Silver · 14K Gold Plated\n💸 From $79.37 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift — made just for her.\n📌 Save this for your gift list\n🛍️ Personalize yours on Etsy — link in bio\n\n💬 Which letter would be on your tag? 👇\n\n#ALNIVA #tagnecklace #initialnecklace #minimalistjewelry #christmasgift",
       "caption_v": "holiday",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-21T22:48:11.159Z",
+      "ig_id": "18349861114262541",
+      "permalink": "https://www.instagram.com/reel/DhOlfwTzYMu/"
     },
     {
       "id": "2026-12-12-story-27-initial-tag-necklace",
@@ -1005,14 +1008,17 @@
       "type": "STORIES",
       "at": "2026-12-21T17:00:00Z",
       "approved": true,
-      "status": "pending",
+      "status": "published",
       "product": "27-initial-tag-necklace",
       "etsy": "https://www.etsy.com/listing/4539389565",
       "media": [
         "https://res.cloudinary.com/wfisznbz/video/upload/v1795765432/alniva/27-initial-tag-necklace/hook.mp4"
       ],
       "caption": "",
-      "video_v": "hook7"
+      "video_v": "hook7",
+      "published_at": "2026-12-21T22:48:55.846Z",
+      "ig_id": "17922194265261059",
+      "permalink": "https://www.instagram.com/stories/alniva_jewelry/4057345485567941924"
     }
   ]
 }
