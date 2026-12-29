@@ -166,7 +166,8 @@
    "at": "2026-12-29T17:00:00Z",
    "video": "https://res.cloudinary.com/wfisznbz/video/upload/v1795765369/alniva/06-daisy-name-necklace/hook.mp4",
    "text": "Wear a little sunshine ✨\n\nWhite enamel petals · Personalized with a name · Radiant yellow center\n💸 From $80.73 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift.\nPersonalize yours on Etsy (ALNIVA), link in bio 🛍️\n\n💬 Who's the ray of sunshine you'd gift this to? 🌼👇\n\n#etsyfinds #daisynecklace #flowernecklace #namenecklace #giftforher",
-   "status": "pending"
+   "status": "missed",
+   "error": "due time passed before a Buffer slot opened"
   },
   {
    "id": "tiktok-hook-11",
