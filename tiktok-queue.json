@@ -184,7 +184,8 @@
    "at": "2026-12-31T17:00:00Z",
    "video": "https://res.cloudinary.com/wfisznbz/video/upload/v1795765443/alniva/30-engraved-padlock-necklace/hook.mp4",
    "text": "A lock for your heart ✨\n\nSleek lock charm · Engraved initial · Minimalist dainty chain\n💸 From $71.76 · Gold, Silver or Rose Gold\n\n🎁 Late for Christmas shipping? Make it her New Year gift.\nPersonalize yours on Etsy (ALNIVA), link in bio 🛍️\n\n💬 What would you engrave on your padlock? 🔒👇\n\n#etsyfinds #padlocknecklace #locknecklace #engravednecklace #giftforher",
-   "status": "pending"
+   "status": "missed",
+   "error": "due time passed before a Buffer slot opened"
   }
  ]
 }
